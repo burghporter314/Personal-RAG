@@ -8,6 +8,7 @@ from weaviate.classes.query import MetadataQuery
 import ollama
 from weaviate.util import generate_uuid5
 
+
 load_dotenv()
 
 weaviate_url = os.environ["WEAVIATE_URL"]
