@@ -1,11 +1,13 @@
 import tomllib
 
+from src.data_preparation import DATA_DIRECTORY
+
 class Config:
     def __init__(self):
         '''
         Open the configuration file and read into the class instance
         '''
-        with open('data/config.toml', 'rb') as f:
+        with open(DATA_DIRECTORY, 'rb') as f:
             self.data = tomllib.load(f)
 
     def get_param(self, param):

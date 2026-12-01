@@ -8,14 +8,18 @@ from weaviate.classes.query import MetadataQuery
 import ollama
 from weaviate.util import generate_uuid5
 
+from src.startup.configuration import Config
 
 load_dotenv()
+
+# Load config instance
+param_config = Config()
 
 weaviate_url = os.environ["WEAVIATE_URL"]
 weaviate_api_key = os.environ["WEAVIATE_API_KEY"]
 
-COLLECTION = "Facts"
-LLM_MODEL = "GPT-OSS"
+COLLECTION = param_config.data["weaviate"]["collection"]
+LLM_MODEL = param_config.data["system"]["model"]
 QUESTION = "What is my education history?"
 
 with open("facts.txt") as f:
