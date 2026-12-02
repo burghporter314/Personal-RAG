@@ -9,7 +9,7 @@ class Extractor(Protocol):
 
 class PDFExtractor:
     '''
-    Implementation of the Extractor Protocol for a PDF Extractor
+    Implementation of the Extractor Protocol for a pdf Extractor
     '''
     def get_text(self) -> str:
         return ""
@@ -17,7 +17,7 @@ class PDFExtractor:
 
 class WordExtractor:
     '''
-    Implementation of the Extractor Protocol for a Word Extractor
+    Implementation of the Extractor Protocol for a word Extractor
     '''
     def get_text(self) -> str:
         return ""
@@ -25,7 +25,7 @@ class WordExtractor:
 
 class TextExtractor:
     '''
-    Implementation of the Extractor Protocol for a Text Extractor
+    Implementation of the Extractor Protocol for a text Extractor
     '''
     def get_text(self) -> str:
         return ""
